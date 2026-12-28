@@ -1,0 +1,8 @@
+game,method,deals,can_be_won,cannot_be_won,not_settled,percent_at_least,percent_at_most,margin_of_error
+Grandfather's Clock,time limit,1000,980,16,4,98.00,98.40,0.87
+TriPeaks,every line of play,100000,96996,3004,0,97.00,97.00,0.11
+Monte Carlo,time limit,1000,789,96,115,78.90,90.40,2.53
+Pyramid,every line of play,10000,6648,3352,0,66.48,66.48,0.93
+Golf,every line of play,10000,4566,5434,0,45.66,45.66,0.98
+Aces Up,every line of play,100000,23321,76679,0,23.32,23.32,0.26
+Russian,time limit,1000,63,919,18,6.30,8.10,1.51

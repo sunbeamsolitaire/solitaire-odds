@@ -36,7 +36,7 @@ Nobody plays a perfect game, so we asked a second question. We dealt 155,000 mor
 | Game | Won | Game | Won |
 |---|--:|---|--:|
 | Grandfather's Clock | 56.2% | Eight Off | 1.4% |
-| Spider, 1 Suit | 31.2% | Seahaven Towers | 1.3% |
+| Spider, 1 Suit | 31.0% | Seahaven Towers | 1.3% |
 | Monte Carlo | 30.9% | Golf | 45 deals |
 | TriPeaks | 29.6% | Aces Up | 44 deals |
 | Pyramid | 24.9% | FreeCell | 31 deals |
@@ -45,7 +45,7 @@ Nobody plays a perfect game, so we asked a second question. We dealt 155,000 mor
 | Easthaven | 9.0% | Gaps | 8 deals |
 | Scorpion II | 8.9% | Beleaguered Castle | 3 deals |
 | Clock | 7.5% | Baker's Game | 2 deals |
-| Klondike Draw 3 | 7.0% | Spiderette | 1 deal |
+| Klondike Draw 3 | 7.0% | Spiderette | 2 deals |
 | Canfield | 5.5% | Accordion | none |
 | Scorpion | 5.0% | Spider, 2 Suits | none |
 | Russian | 3.9% | Spider, 4 Suits | none |
